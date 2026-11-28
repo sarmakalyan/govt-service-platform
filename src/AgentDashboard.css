@@ -1,0 +1,389 @@
+
+/* =================================
+   SEVASETU SERVICE AGENT DASHBOARD
+================================= */
+
+.agent-dashboard {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #17243b;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.agent-header {
+  min-height: 82px;
+  padding: 16px 5%;
+  background: #ffffff;
+  border-bottom: 1px solid #e7edf4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.agent-header h2 {
+  margin: 0;
+  color: #0866c6;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.agent-header p {
+  margin: 4px 0 0;
+  color: #7a899e;
+  font-size: 12px;
+}
+
+.agent-header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  background: #eaf2fc;
+  color: #0866c6;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.agent-header button:hover {
+  background: #d7e9fb;
+}
+
+/* MAIN CONTENT */
+
+.agent-content {
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 35px 5%;
+}
+
+/* WELCOME SECTION */
+
+.agent-welcome {
+  min-height: 190px;
+  padding: 35px 40px;
+  margin-bottom: 30px;
+  border-radius: 17px;
+  background: linear-gradient(120deg, #0756a5, #1688dc);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 10px 28px rgba(8, 102, 198, .13);
+}
+
+.agent-welcome span {
+  display: inline-block;
+  color: #d5e9ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  margin-bottom: 12px;
+}
+
+.agent-welcome h1 {
+  margin: 0 0 10px;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.2;
+}
+
+.agent-welcome p {
+  margin: 0;
+  color: #e0efff;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.agent-welcome > svg {
+  flex-shrink: 0;
+  opacity: .85;
+  margin-right: 12px;
+}
+
+/* STATISTICS */
+
+.agent-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 19px;
+  margin-bottom: 32px;
+}
+
+.agent-stats article {
+  min-height: 150px;
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #e9eef5;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(30, 60, 100, .04);
+  transition: .2s;
+}
+
+.agent-stats article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(30, 60, 100, .08);
+}
+
+.agent-stats article svg {
+  width: 25px;
+  height: 25px;
+  color: #0873c9;
+}
+
+.agent-stats article h3 {
+  margin: 13px 0 4px;
+  color: #173b62;
+  font-size: 29px;
+}
+
+.agent-stats article p {
+  margin: 0;
+  color: #78869a;
+  font-size: 13px;
+}
+
+/* REQUEST SECTION */
+
+.agent-requests {
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e9eef5;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(30, 60, 100, .04);
+}
+
+.agent-requests > h2 {
+  margin: 0 0 7px;
+  color: #173b62;
+  font-size: 21px;
+}
+
+.agent-requests > p {
+  margin: 0 0 24px;
+  color: #8492a6;
+  font-size: 13px;
+}
+
+.agent-empty {
+  padding: 35px 15px;
+  text-align: center;
+  color: #8492a6;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+/* REQUEST LIST */
+
+.agent-request-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* REQUEST CARD */
+
+.agent-request-card {
+  min-width: 0;
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #e4eaf2;
+  border-radius: 13px;
+  transition: .2s;
+}
+
+.agent-request-card:hover {
+  border-color: #b8d7f5;
+  box-shadow: 0 7px 20px rgba(30, 60, 100, .06);
+}
+
+.request-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.request-top h3 {
+  margin: 0 0 7px;
+  color: #173b62;
+  font-size: 17px;
+}
+
+.request-top p {
+  margin: 0;
+  color: #7b899c;
+  font-size: 12px;
+}
+
+/* STATUS BADGES */
+
+.status {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 7px 11px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.status-pending {
+  color: #986609;
+  background: #fff3d8;
+}
+
+.status-in-progress {
+  color: #1769b1;
+  background: #e6f2ff;
+}
+
+.status-completed {
+  color: #168653;
+  background: #e2f7ec;
+}
+
+.status-rejected {
+  color: #c43d3d;
+  background: #fff0f0;
+}
+
+/* DESCRIPTION */
+
+.request-description {
+  padding: 15px;
+  margin: 0 0 14px;
+  border-radius: 9px;
+  background: #f7f9fc;
+  color: #586980;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.agent-request-card small {
+  display: block;
+  color: #9aa6b5;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+/* ACTION BUTTONS */
+
+.request-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid #edf1f6;
+}
+
+.request-actions button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.accept-btn {
+  background: #0873c9;
+  color: #ffffff;
+}
+
+.accept-btn:hover {
+  background: #0756a5;
+}
+
+.reject-btn {
+  background: #fff0f0;
+  color: #c43d3d;
+}
+
+.reject-btn:hover {
+  background: #ffe0e0;
+}
+
+.complete-btn {
+  background: #e2f7ec;
+  color: #168653;
+}
+
+.complete-btn:hover {
+  background: #cceedd;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .agent-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .agent-request-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .agent-header {
+    padding: 15px 5%;
+  }
+
+  .agent-content {
+    padding: 23px 4%;
+  }
+
+  .agent-welcome {
+    padding: 27px 23px;
+  }
+
+  .agent-welcome > svg {
+    width: 34px;
+    height: 34px;
+    margin: 0;
+  }
+
+  .agent-stats {
+    gap: 12px;
+  }
+
+  .agent-stats article {
+    padding: 17px;
+    min-height: 135px;
+  }
+
+  .agent-requests {
+    padding: 19px;
+  }
+
+  .agent-request-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .agent-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-welcome {
+    align-items: flex-start;
+  }
+
+  .request-top {
+    flex-direction: column;
+  }
+}
